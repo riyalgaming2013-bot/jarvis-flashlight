@@ -1,0 +1,22 @@
+{
+  "name": "JARVIS Flashlight",
+  "short_name": "JARVIS",
+  "description": "Shake your phone to toggle the flashlight",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#010b14",
+  "theme_color": "#00f5ff",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://via.placeholder.com/192x192/010b14/00f5ff?text=J",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://via.placeholder.com/512x512/010b14/00f5ff?text=J",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
